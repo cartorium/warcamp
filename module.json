@@ -1,0 +1,50 @@
+{
+  "id": "war-camp",
+  "title": "War camp",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>War Camp by Cartorium </p><p>https://www.patreon.com/Cartorium</p>",
+  "authors": [
+    {
+      "name": "Cartorium",
+      "url": "https://www.patreon.com/Cartorium",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/cartorium/warcamp",
+  "manifest": "https://raw.githubusercontent.com/cartorium/warcamp/main/module.json",
+  "download": "https://github.com/cartorium/warcamp/releases/latest/download/war-camp.zip",
+  "icon": "clean cart.png",
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "pack-1",
+      "label": "Pack 1",
+      "path": "packs/pack-1",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "pack-2",
+      "label": "Pack 2",
+      "path": "packs/pack-2",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ]
+}
